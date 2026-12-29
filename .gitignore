@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+*.zip
+
+# Server dependencies & local Cloudflare state
+server/node_modules/
+server/.wrangler/
+server/wrangler.toml
