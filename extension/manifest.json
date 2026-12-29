@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "OpenDanmu - 云盘美剧弹幕与 AI 伴看",
+  "version": "0.2.0",
+  "description": "为夸克网盘等在线视频叠加跨平台在线同步弹幕与 AI 文化梗/彩蛋科普层（v0.2）",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://pan.quark.cn/*",
+    "https://*.workers.dev/*",
+    "https://api.deepseek.com/*",
+    "https://api.openai.com/*",
+    "http://localhost:*/*",
+    "http://127.0.0.1:*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "OpenDanmu 设置"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://pan.quark.cn/*",
+        "http://localhost:*/*",
+        "http://127.0.0.1:*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "samples/*.json"
+      ],
+      "matches": [
+        "https://pan.quark.cn/*",
+        "http://localhost:*/*",
+        "http://127.0.0.1:*/*"
+      ]
+    }
+  ]
+}
