@@ -1,0 +1,58 @@
+{
+  "schema": "opendanmu/v0.1",
+  "tmdbId": 2316,
+  "season": 1,
+  "episode": 1,
+  "title": "The Office (US) S01E01 - Pilot",
+  "comments": [
+    { "time": 3, "text": "梦开始的地方！Dunder Mifflin 斯克兰顿分部！" },
+    { "time": 7, "text": "前方高能：迈克尔的尴尬美学正式启动" },
+    { "time": 12, "text": "这剧第一季有点尬，挺过去第二季直接封神" },
+    { "time": 18, "text": "Jim 看镜头的经典眼神杀要来了哈哈哈" },
+    { "time": 26, "text": "World's Best Boss 杯子居然是自己买的笑死" },
+    { "time": 40, "text": "Pam 好温柔啊，这时候还和 Roy 订着婚" },
+    { "time": 55, "text": "Dwight 登场！我的甜菜农场主！" },
+    { "time": 75, "text": "果冻订书机！！美剧史名场面预警！" },
+    { "time": 95, "text": "Michael: 我觉得自己更像是大家的朋友，然后才是老板（经典的灾难发言）" },
+    { "time": 130, "text": "每次 Michael 讲冷笑话，摄影师切特写我都脚趾抠地" },
+    { "time": 180, "text": "Ryan 第一集还是个老实巴交的实习生，谁能想到后面..." },
+    { "time": 240, "text": "Dwight: Assistant TO the Regional Manager! 永远的梗" }
+  ],
+  "trivia": [
+    {
+      "time": 4,
+      "duration": 9,
+      "category": "彩蛋",
+      "title": "美版 vs 英版第一集",
+      "content": "美版《The Office》第一集几乎逐字照搬了 Ricky Gervais 的英版原剧剧本，所以整体氛围偏冷、偏尴尬；从第二季开始编剧转向美式温情喜剧，口碑彻底起飞。"
+    },
+    {
+      "time": 24,
+      "duration": 9,
+      "category": "文化梗",
+      "title": "World's Best Boss 马克杯",
+      "content": "Michael 桌上那只“世界最佳老板”杯子不是员工送的，而是他在美国连锁搞笑礼品店 Spencer's Gifts 自己买来摆拍的，奠定了他极度渴望被喜爱的核心人设。"
+    },
+    {
+      "time": 52,
+      "duration": 9,
+      "category": "人物",
+      "title": "伪纪录片（Mockumentary）手法",
+      "content": "本剧采用无现场笑声罐头、手持晃动镜头+单人采访的伪纪录片风格。每当办公室发生荒诞瞬间，Jim 默契地转头盯镜头，成了全剧最具标志性的“打破第四面墙”笑点。"
+    },
+    {
+      "time": 74,
+      "duration": 10,
+      "category": "彩蛋",
+      "title": "果冻订书机（Stapler in Jell-O）",
+      "content": "Jim 把 Dwight 的订书机封进果冻的恶作剧源自英版经典桥段，后来成为整个美剧史上最著名的办公室恶作剧之一。剧组道具师为此专门测试了好几种明胶配比防止塌陷。"
+    },
+    {
+      "time": 125,
+      "duration": 9,
+      "category": "俚语笑点",
+      "title": "Downsizing（裁员）的职场黑话",
+      "content": "美式职场常用 downsizing / right-sizing 等委婉词来包装裁员（layoff）。剧中老板们一边安抚“只是优化架构”，一边人人自危，精准讽刺了千禧年初的美国白领文化。"
+    }
+  ]
+}
