@@ -24,21 +24,11 @@
 - **美式梗看不懂**：大量职场黑话、双关笑点、欧美文化典故和幕后彩蛋，光看字幕一头雾水；
 - **换个设备/换个网盘就断档**：你在夸克看、朋友在 NAS 看，大家各看各的，弹幕无法互通。
 
-**OpenDanmu** 就是为了解决这个问题而生的开源伴看工具。打开视频后，画面上会叠加两个可独立开关的图层：
+**OpenDanmu** 就是为了解决这个问题而生的开源伴看工具。打开视频后，画面上会叠加两个可独立开关的图层（实拍效果如下）：
 
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│  ╭────────────────────────────────────╮                                 │
-│  │ [文化梗] World's Best Boss 马克杯   │      ← 梦开始的地方！斯克兰顿！  │
-│  │ Michael 桌上那只杯子不是员工送的，   │                                 │
-│  │ 而是他在搞笑礼品店自己买来摆拍的。   │           ← 果冻订书机名场面预警 │
-│  ╰────────────────────────────────────╯                                 │
-│                                                                         │
-│                        [ 正在播放：The Office S01E01 ]                   │
-│                                                                         │
-│                                                      ● 弹幕 [控制面板]   │
-└─────────────────────────────────────────────────────────────────────────┘
-```
+<div align="center">
+  <img src="./docs/demo.png" alt="OpenDanmu 夸克网盘《The Office》弹幕与 AI 科普实拍效果" width="90%" />
+</div>
 
 ### 这个项目面向谁？
 
@@ -99,14 +89,14 @@
 
 ```mermaid
 flowchart LR
-    Web["Chrome 扩展<br/>夸克网盘网页端"]
-    IOS["iPhone / iPad 播放器<br/>SenPlayer / VidHub / Forward"]
-    API["Cloudflare Workers<br/>opendanmu-api"]
-    DB[("Cloudflare D1<br/>episodes / comments / trivia")]
+    Web["Chrome 扩展 - 夸克网盘网页端"]
+    IOS["iPhone / iPad - SenPlayer / VidHub"]
+    API["Cloudflare Workers - opendanmu-api"]
+    DB[("Cloudflare D1 SQLite")]
 
-    Web <-->|"Native REST v1<br/>tmdb:2316:s01:e01"| API
-    IOS -->|"DanDanPlay v2 / XML<br/>episodeId: 23160101"| API
-    API <--> DB
+    Web <-->|Native REST v1| API
+    IOS -->|DanDanPlay v2 & XML| API
+    API <-->|SQL| DB
 ```
 
 <details>
