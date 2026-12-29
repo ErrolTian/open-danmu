@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>OpenDanmu 设置</title>
+  <style>
+    body {
+      width: 340px;
+      margin: 0;
+      padding: 14px;
+      background: #0f172a;
+      color: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 13px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      color: #38bdf8;
+    }
+    .sub {
+      margin: 0 0 12px;
+      font-size: 11px;
+      color: #94a3b8;
+    }
+    .section-title {
+      margin: 12px 0 6px;
+      padding-top: 10px;
+      border-top: 1px solid #1e293b;
+      font-size: 12px;
+      font-weight: 700;
+      color: #7dd3fc;
+    }
+    label {
+      display: block;
+      margin: 8px 0 4px;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 7px 9px;
+      border-radius: 7px;
+      border: 1px solid #334155;
+      background: #020617;
+      color: #f8fafc;
+      font-size: 12px;
+      outline: none;
+    }
+    input:focus {
+      border-color: #38bdf8;
+    }
+    .row {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    button {
+      padding: 6px 10px;
+      border-radius: 7px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #e2e8f0;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #334155;
+    }
+    .save-btn {
+      width: 100%;
+      margin-top: 14px;
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #ffffff;
+      font-weight: 600;
+      padding: 8px;
+    }
+    .save-btn:hover {
+      background: #0369a1;
+    }
+    #msg, #conn-msg {
+      margin-top: 6px;
+      font-size: 11px;
+      color: #4ade80;
+      min-height: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>OpenDanmu v0.2 · 跨平台同步设置</h1>
+  <p class="sub">跨云盘统一弹幕与 AI 科普（Cloudflare Workers + D1）</p>
+
+  <label for="server-url">云端同步服务器地址 (Server URL)</label>
+  <input id="server-url" type="text" placeholder="https://opendanmu-api.xxx.workers.dev" />
+  <div class="row">
+    <button id="test-conn-btn">测试连接</button>
+    <button id="preset-local-server">本地调试 (127.0.0.1:8787)</button>
+  </div>
+  <div id="conn-msg"></div>
+
+  <div class="section-title">AI 字幕科普生成配置（可选，仅自己生成新剧集时需要）</div>
+  <div class="row">
+    <button id="preset-deepseek">DeepSeek</button>
+    <button id="preset-openai">OpenAI</button>
+    <button id="preset-ollama">本地 Ollama</button>
+  </div>
+
+  <label for="api-base">API Base URL (OpenAI 兼容)</label>
+  <input id="api-base" type="text" placeholder="https://api.deepseek.com/v1" />
+
+  <label for="api-model">模型名称</label>
+  <input id="api-model" type="text" placeholder="deepseek-chat" />
+
+  <label for="api-key">API Key</label>
+  <input id="api-key" type="password" placeholder="sk-..." />
+
+  <button class="save-btn" id="save-btn">保存全部配置</button>
+  <div id="msg"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
